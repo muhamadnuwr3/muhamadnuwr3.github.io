@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.masar.nabd",
+        "sha256_cert_fingerprints": ["6F:DF:87:1C:C2:D3:39:65:7C:9A:92:4F:F0:97:A1:6F:4B:94:AD:E1:4D:58:36:AE:8E:51:2E:AC:6E:2B:DE:AB"]
+      }
+    }]
